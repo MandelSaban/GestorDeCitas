@@ -1,4 +1,4 @@
-import Formulario from "./Form"
+import Formulario from "./Form.jsx"
 import './App.css'
 
 function App() {
